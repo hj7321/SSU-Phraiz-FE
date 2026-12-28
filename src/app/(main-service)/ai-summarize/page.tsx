@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "ko_KR",
-    url: "https://www.phraiz.com/ai-summarize",
+    url: "https://ssu-phraiz-fe.vercel.app/ai-summarize",
     title: "Phraiz",
     description: "AI 문장 요약",
     images: ["/opengraph/ai-summarize.png"],
